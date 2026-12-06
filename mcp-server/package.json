@@ -1,0 +1,17 @@
+{
+  "name": "hw-arch-viewer-mcp",
+  "version": "1.0.0",
+  "description": "Lightweight local MCP server that scans embedded/IoT project folders and generates .hw-arch.json for HW-Arch Studio",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "hw-arch-mcp": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.24.0"
+  }
+}
